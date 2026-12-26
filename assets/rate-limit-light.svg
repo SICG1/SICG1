@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="292" viewBox="0 0 640 292" role="img" aria-labelledby="t d">
-  <title id="t">Prueba de un límite de solicitudes</title>
-  <desc id="d">Dos filas de 30 solicitudes. Con la misma ruta pasan 5. Con 30 formas distintas de esa ruta pasan las 30.</desc>
+  <title id="t">Test of a rate limit</title>
+  <desc id="d">Two rows of 30 requests. With the same path, 5 pass. With 30 different forms of that path, all 30 pass.</desc>
   <style>
-    text { font: 600 30px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif; fill: #F0F6FC; }
-    .m { font: 400 28px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #9198A1; white-space: pre; }
+    text { font: 600 30px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif; fill: #1F2328; }
+    .m { font: 400 28px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #59636E; white-space: pre; }
     .n { text-anchor: end; font-weight: 700; }
-    text.ok, path.ok { fill: #5EDCEB; }
-    text.al, tspan.al { fill: #F2B93B; }
-    path.al { fill: #F2B93B; }
+    text.ok, path.ok { fill: #0F4C5C; }
+    text.al, tspan.al { fill: #8F5600; }
+    path.al { fill: #C27A00; }
     tspan.al { font-weight: 700; }
-    .no { fill: none; stroke: #7D8590; stroke-width: 2; }
+    .no { fill: none; stroke: #818B98; stroke-width: 2; }
   </style>
-  <text x="0" y="28">Misma ruta, 30 veces</text>
-  <text class="n ok" x="640" y="28">5 pasan</text>
+  <text x="0" y="28">Same path, 30 times</text>
+  <text class="n ok" x="640" y="28">5 pass</text>
   <text class="m" x="0" y="66">/v1/users/me</text>
   <path class="ok" d="M0.0 82h14v42h-14zM21.6 82h14v42h-14zM43.2 82h14v42h-14zM64.8 82h14v42h-14zM86.3 82h14v42h-14z"/>
   <path class="no" d="M108.9 83h12v40h-12zM130.5 83h12v40h-12zM152.1 83h12v40h-12zM173.7 83h12v40h-12zM195.3 83h12v40h-12zM216.9 83h12v40h-12zM238.4 83h12v40h-12zM260.0 83h12v40h-12zM281.6 83h12v40h-12zM303.2 83h12v40h-12zM324.8 83h12v40h-12zM346.4 83h12v40h-12zM368.0 83h12v40h-12zM389.6 83h12v40h-12zM411.1 83h12v40h-12zM432.7 83h12v40h-12zM454.3 83h12v40h-12zM475.9 83h12v40h-12zM497.5 83h12v40h-12zM519.1 83h12v40h-12zM540.7 83h12v40h-12zM562.2 83h12v40h-12zM583.8 83h12v40h-12zM605.4 83h12v40h-12zM627.0 83h12v40h-12z"/>
-  <text x="0" y="194">30 formas de la misma ruta</text>
-  <text class="n al" x="640" y="194">30 pasan</text>
+  <text x="0" y="194">30 forms of the same path</text>
+  <text class="n al" x="640" y="194">30 pass</text>
   <text class="m" x="0" y="232">/v1/<tspan class="al">./</tspan>users/me  /v1/<tspan class="al">././</tspan>users/me …</text>
   <path class="al" d="M0.0 248h14v42h-14zM21.6 248h14v42h-14zM43.2 248h14v42h-14zM64.8 248h14v42h-14zM86.3 248h14v42h-14zM107.9 248h14v42h-14zM129.5 248h14v42h-14zM151.1 248h14v42h-14zM172.7 248h14v42h-14zM194.3 248h14v42h-14zM215.9 248h14v42h-14zM237.4 248h14v42h-14zM259.0 248h14v42h-14zM280.6 248h14v42h-14zM302.2 248h14v42h-14zM323.8 248h14v42h-14zM345.4 248h14v42h-14zM367.0 248h14v42h-14zM388.6 248h14v42h-14zM410.1 248h14v42h-14zM431.7 248h14v42h-14zM453.3 248h14v42h-14zM474.9 248h14v42h-14zM496.5 248h14v42h-14zM518.1 248h14v42h-14zM539.7 248h14v42h-14zM561.2 248h14v42h-14zM582.8 248h14v42h-14zM604.4 248h14v42h-14zM626.0 248h14v42h-14z"/>
 </svg>
