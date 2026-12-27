@@ -19,7 +19,7 @@ I have sent dozens of other reports in private to vendors and open source projec
 
 ### Merged contributions
 
-As of 27 December 2026, 16 pull requests in seven projects:
+As of 27 December 2026, 17 pull requests in eight projects:
 
 - **[OWASP Web Security Testing Guide](https://github.com/OWASP/wstg)**, the reference for testing web applications. [#1912](https://github.com/OWASP/wstg/pull/1912) · [#1917](https://github.com/OWASP/wstg/pull/1917) · [#1920](https://github.com/OWASP/wstg/pull/1920) · [#1921](https://github.com/OWASP/wstg/pull/1921) · [#1922](https://github.com/OWASP/wstg/pull/1922)
   - SQL injection: payloads that current databases reject now work.
@@ -27,6 +27,7 @@ As of 27 December 2026, 16 pull requests in seven projects:
   - Client side: I ran the examples in Chromium, Firefox and WebKit, and fixed the ones that did nothing.
   - Rate limits: how variants of a path bypass them, and how to confirm it.
 - **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)**, a governance, risk and compliance platform: a locked assessment no longer changes when it is synced to actions. [#5714](https://github.com/intuitem/ciso-assistant-community/pull/5714)
+- **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)**, a password server: rate limits count an IPv6 /64 as one client, so changing address no longer resets them. [#8156](https://github.com/dani-garcia/vaultwarden/pull/8156)
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: it no longer reports a missing `X-Frame-Options` when `frame-ancestors` already protects the page. [#974](https://github.com/wapiti-scanner/wapiti/pull/974)
 - **[mitmproxy](https://github.com/mitmproxy/mitmproxy)**, an intercepting proxy for web traffic: the console now highlights the focused row in the flow list, and intercepted DNS flows get their color. [#8752](https://github.com/mitmproxy/mitmproxy/pull/8752)
 - **[pefile](https://github.com/erocarrera/pefile)**, which reads Windows executables: `dump_dict()` now includes the forwarded libraries of bound imports. [#757](https://github.com/erocarrera/pefile/pull/757)
@@ -85,7 +86,6 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 - **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)**: the Chilean Cybersecurity Framework Law (Law 21.663) as a framework that anyone can assess against. [#5715](https://github.com/intuitem/ciso-assistant-community/pull/5715)
 - **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: complete preference files, and the values and severity of the selected benchmark. [#914](https://github.com/usnistgov/macos_security/pull/914) · [#915](https://github.com/usnistgov/macos_security/pull/915)
 - **[DefectDojo](https://github.com/DefectDojo/django-DefectDojo)**: a report exports only the findings of the page it was opened from. [#17333](https://github.com/DefectDojo/django-DefectDojo/pull/17333)
-- **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)**: rate limits count an IPv6 /64 as one client. [#8156](https://github.com/dani-garcia/vaultwarden/pull/8156)
 
 **Developer tools**
 
