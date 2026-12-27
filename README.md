@@ -92,6 +92,16 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 - **Anthropic**: the action that reads long pull request threads, the Python Agent SDK, the cookbooks and the sandbox runtime. [#2250](https://github.com/anthropics/claude-code-action/pull/2250) · [#1757](https://github.com/anthropics/claude-agent-sdk-python/pull/1757) · [#1100](https://github.com/anthropics/claude-cookbooks/pull/1100) · [#1101](https://github.com/anthropics/claude-cookbooks/pull/1101) · [#972](https://github.com/anthropics/sandbox-runtime/pull/972)
 - **[npm](https://github.com/npm/cli/pull/10561)**, **[Jest](https://github.com/jestjs/jest/pull/16785)**, **[TruffleHog](https://github.com/trufflesecurity/trufflehog/pull/5774)**, **[hadolint](https://github.com/hadolint/hadolint/pull/1316)**, **[bat](https://github.com/sharkdp/bat/pull/4350)** and **[MDN in Spanish](https://github.com/mdn/translated-content/pull/41590)**.
 
+### Reported issues
+
+In **[Claude Code](https://github.com/anthropics/claude-code)**, each one with the steps to reproduce it:
+
+- On Windows, Python scripts that print accented characters stop with an error in the Bash tool. [#120484](https://github.com/anthropics/claude-code/issues/120484)
+- On Windows, file searches find nothing when the pattern has a folder and a backslash. [#120485](https://github.com/anthropics/claude-code/issues/120485)
+- On Windows, a nested `AGENTS.md` is skipped when the drive letter changes case. [#120492](https://github.com/anthropics/claude-code/issues/120492)
+- Two of the example settings files fail validation, so all of their protections are ignored. [#120486](https://github.com/anthropics/claude-code/issues/120486)
+- Documentation: status line examples that print nothing on Windows, and background subagent reports that get lost. [#120488](https://github.com/anthropics/claude-code/issues/120488) · [#120493](https://github.com/anthropics/claude-code/issues/120493)
+
 ### Rapid response kits
 
 **[cutsecurity-respuesta-rapida](https://github.com/SICG1/cutsecurity-respuesta-rapida)** helps you check your systems when a vulnerability starts being exploited. Each kit has a read-only checker, detection rules and a guide in Spanish.
