@@ -20,7 +20,7 @@ I have sent dozens of other reports in private to vendors and open source projec
 
 ### Merged contributions
 
-As of 29 December 2026, 29 pull requests in 18 projects:
+As of 29 December 2026, 30 pull requests in 18 projects:
 
 - **[OWASP Web Security Testing Guide](https://github.com/OWASP/wstg)**, the reference for testing web applications. [#1912](https://github.com/OWASP/wstg/pull/1912) · [#1917](https://github.com/OWASP/wstg/pull/1917) · [#1920](https://github.com/OWASP/wstg/pull/1920) · [#1921](https://github.com/OWASP/wstg/pull/1921) · [#1922](https://github.com/OWASP/wstg/pull/1922)
   - SQL injection: payloads that current databases reject now work.
@@ -32,7 +32,7 @@ As of 29 December 2026, 29 pull requests in 18 projects:
 - **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: the SCAP content uses the values and the severity of the selected benchmark. [#915](https://github.com/usnistgov/macos_security/pull/915)
 - **[testssl.sh](https://github.com/testssl/testssl.sh)**, which checks TLS servers: the size of the ephemeral DH key counts for the rating again, and insecure redirects are found in more cases. [#3292](https://github.com/testssl/testssl.sh/pull/3292) · [#3293](https://github.com/testssl/testssl.sh/pull/3293)
 - **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: two templates that missed vulnerable servers, because of the case of a header, now match. [#18806](https://github.com/projectdiscovery/nuclei-templates/pull/18806)
-- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: it now reads login forms correctly on pages that redirect. [#3810](https://github.com/CERT-Polska/Artemis/pull/3810)
+- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: it now reads login forms correctly on pages that redirect, and a limit below one request per second no longer turns the limit off in port scanning and crawling. [#3808](https://github.com/CERT-Polska/Artemis/pull/3808) · [#3810](https://github.com/CERT-Polska/Artemis/pull/3810)
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: it no longer reports a missing `X-Frame-Options` when `frame-ancestors` already protects the page. [#974](https://github.com/wapiti-scanner/wapiti/pull/974)
 - **[mitmproxy](https://github.com/mitmproxy/mitmproxy)**, an intercepting proxy for web traffic: the console now highlights the focused row in the flow list, and intercepted DNS flows get their color. [#8752](https://github.com/mitmproxy/mitmproxy/pull/8752)
 - **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)**, a reference of payloads for web testing: the Python payloads that called a function that does not exist now run. [#899](https://github.com/swisskyrepo/PayloadsAllTheThings/pull/899)
@@ -83,7 +83,7 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 **Testing and scanning**
 
 - **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: two CRLF injection templates that never matched now do. [#18815](https://github.com/projectdiscovery/nuclei-templates/pull/18815)
-- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: request limits below one per second, and support for the current version of `humble`. [#3808](https://github.com/CERT-Polska/Artemis/pull/3808) · [#3809](https://github.com/CERT-Polska/Artemis/pull/3809)
+- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: support for the current version of `humble`. [#3809](https://github.com/CERT-Polska/Artemis/pull/3809)
 - **[DependencyCheck](https://github.com/dependency-check/DependencyCheck)**: MSBuild properties set in the project are resolved. [#9041](https://github.com/dependency-check/DependencyCheck/pull/9041)
 - **[OWASP pytm](https://github.com/OWASP/pytm)**, threat modeling as code: findings are escaped in reports, and elements out of scope are gray again. [#422](https://github.com/OWASP/pytm/pull/422) · [#423](https://github.com/OWASP/pytm/pull/423)
 
