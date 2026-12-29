@@ -11,28 +11,36 @@ I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by G
 <a href="https://www.linkedin.com/in/sebastiansicg/"><img src="assets/linkedin.svg" height="48" alt="Connect with me on LinkedIn"></a>
 </p>
 
-### Security advisories
+### Security advisories and recognition
 
+- **[ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk)**, the official library to add Chile's national digital identity login to a website, by the Chilean government: another subdomain could interfere with a login. I reported it in private, together with a request that stalled Python servers and two problems in the example hosts, and version 0.2.0 fixes them. The team thanks me in the [release notes](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#020) and lists me in its **[hall of fame](https://github.com/digital-gob-cl/cu-sdk/blob/main/SECURITY.md#sal%C3%B3n-de-la-fama)**.
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: a scanned website could make a `curl` command in the report upload a local file from the computer of the person who runs it. I reported it in private, and it was fixed the same day. [GHSA-pc3p-rh7c-jj25](https://github.com/wapiti-scanner/wapiti/security/advisories/GHSA-pc3p-rh7c-jj25)
 
 I have sent dozens of other reports in private to vendors and open source projects. I add each one here once its fix is public.
 
 ### Merged contributions
 
-As of 27 December 2026, 17 pull requests in eight projects:
+As of 29 December 2026, 29 pull requests in 18 projects:
 
 - **[OWASP Web Security Testing Guide](https://github.com/OWASP/wstg)**, the reference for testing web applications. [#1912](https://github.com/OWASP/wstg/pull/1912) · [#1917](https://github.com/OWASP/wstg/pull/1917) · [#1920](https://github.com/OWASP/wstg/pull/1920) · [#1921](https://github.com/OWASP/wstg/pull/1921) · [#1922](https://github.com/OWASP/wstg/pull/1922)
   - SQL injection: payloads that current databases reject now work.
   - Malicious file uploads: the web shell, Java and ZIP examples run as written.
   - Client side: I ran the examples in Chromium, Firefox and WebKit, and fixed the ones that did nothing.
   - Rate limits: how variants of a path bypass them, and how to confirm it.
-- **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)**, a governance, risk and compliance platform: a locked assessment no longer changes when it is synced to actions. [#5714](https://github.com/intuitem/ciso-assistant-community/pull/5714)
+- **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)**, a governance, risk and compliance platform: a locked assessment no longer changes when it is synced to actions, and the Chilean Cybersecurity Framework Law (Law 21.663) is now a framework that anyone can assess against. [#5714](https://github.com/intuitem/ciso-assistant-community/pull/5714) · [#5715](https://github.com/intuitem/ciso-assistant-community/pull/5715)
 - **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)**, a password server: rate limits count an IPv6 /64 as one client, so changing address no longer resets them. [#8156](https://github.com/dani-garcia/vaultwarden/pull/8156)
+- **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: the SCAP content uses the values and the severity of the selected benchmark. [#915](https://github.com/usnistgov/macos_security/pull/915)
+- **[testssl.sh](https://github.com/testssl/testssl.sh)**, which checks TLS servers: the size of the ephemeral DH key counts for the rating again, and insecure redirects are found in more cases. [#3292](https://github.com/testssl/testssl.sh/pull/3292) · [#3293](https://github.com/testssl/testssl.sh/pull/3293)
+- **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: two templates that missed vulnerable servers, because of the case of a header, now match. [#18806](https://github.com/projectdiscovery/nuclei-templates/pull/18806)
+- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: it now reads login forms correctly on pages that redirect. [#3810](https://github.com/CERT-Polska/Artemis/pull/3810)
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: it no longer reports a missing `X-Frame-Options` when `frame-ancestors` already protects the page. [#974](https://github.com/wapiti-scanner/wapiti/pull/974)
 - **[mitmproxy](https://github.com/mitmproxy/mitmproxy)**, an intercepting proxy for web traffic: the console now highlights the focused row in the flow list, and intercepted DNS flows get their color. [#8752](https://github.com/mitmproxy/mitmproxy/pull/8752)
+- **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)**, a reference of payloads for web testing: the Python payloads that called a function that does not exist now run. [#899](https://github.com/swisskyrepo/PayloadsAllTheThings/pull/899)
+- **[ForensicArtifacts](https://github.com/ForensicArtifacts/artifacts)**, definitions of digital evidence: the Windows paths of Firefox and Symantec are correct. [#704](https://github.com/ForensicArtifacts/artifacts/pull/704)
 - **[pefile](https://github.com/erocarrera/pefile)**, which reads Windows executables: `dump_dict()` now includes the forwarded libraries of bound imports. [#757](https://github.com/erocarrera/pefile/pull/757)
 - **[ARTEX](https://github.com/BaaRai/ARTEX)**, an AI penetration testing system: live streams no longer skip events and end when the server stops, the next model profile is tried when a request is too large, the server takes its port before it opens the data stores, settings keep unsaved input, and idle tasks make fewer database queries. [#2293](https://github.com/BaaRai/ARTEX/pull/2293) · [#2294](https://github.com/BaaRai/ARTEX/pull/2294) · [#2295](https://github.com/BaaRai/ARTEX/pull/2295) · [#2297](https://github.com/BaaRai/ARTEX/pull/2297) · [#2298](https://github.com/BaaRai/ARTEX/pull/2298) · [#2299](https://github.com/BaaRai/ARTEX/pull/2299)
 - **[Alderson](https://github.com/divergentlabsxyz/alderson)**, a security sidecar: it did not start with the pinned version of ONNX Runtime, so I updated it. [#2](https://github.com/divergentlabsxyz/alderson/pull/2)
+- Developer tools: **[folium](https://github.com/python-visualization/folium/pull/2526)** escapes the dates of its timeline slider, **[hadolint](https://github.com/hadolint/hadolint/pull/1316)** skips names that a shell cannot use as variables, **[mcp-proxy](https://github.com/punkpeye/mcp-proxy/pull/145)** has README examples that run, and **[Buzz](https://github.com/chidiwilliams/buzz/pull/1776)** has a corrected Spanish translation.
 
 <details>
 <summary><b>See the mitmproxy change, before and after</b></summary>
@@ -71,26 +79,23 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 - **[MISP](https://github.com/MISP/MISP)**: Suricata rules for file names load and match, URLs with a bracketed `://` are read, and a label in the NIS2 taxonomy is corrected. [#11454](https://github.com/MISP/MISP/pull/11454) · [#11455](https://github.com/MISP/MISP/pull/11455) · [taxonomies #371](https://github.com/MISP/misp-taxonomies/pull/371)
 - **[OWASP ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)**: excluding `XML` from a rule removes its XML targets. [#3866](https://github.com/owasp-modsecurity/ModSecurity/pull/3866)
 - **[ClamAV](https://github.com/Cisco-Talos/clamav)**: reading short octal escapes in PDF strings. [#2031](https://github.com/Cisco-Talos/clamav/pull/2031)
-- **[ForensicArtifacts](https://github.com/ForensicArtifacts/artifacts)**: Windows paths in the Firefox and Symantec definitions. [#704](https://github.com/ForensicArtifacts/artifacts/pull/704)
 
 **Testing and scanning**
 
-- **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: templates that never matched now do. [#18806](https://github.com/projectdiscovery/nuclei-templates/pull/18806) · [#18815](https://github.com/projectdiscovery/nuclei-templates/pull/18815)
-- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: request limits below one per second, support for the current version of `humble`, and login forms on pages that redirect. [#3808](https://github.com/CERT-Polska/Artemis/pull/3808) · [#3809](https://github.com/CERT-Polska/Artemis/pull/3809) · [#3810](https://github.com/CERT-Polska/Artemis/pull/3810)
-- **[testssl.sh](https://github.com/testssl/testssl.sh)**: the size of the ephemeral DH key counts for the rating again, and insecure redirects are found in more cases. [#3292](https://github.com/testssl/testssl.sh/pull/3292) · [#3293](https://github.com/testssl/testssl.sh/pull/3293)
+- **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: two CRLF injection templates that never matched now do. [#18815](https://github.com/projectdiscovery/nuclei-templates/pull/18815)
+- **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: request limits below one per second, and support for the current version of `humble`. [#3808](https://github.com/CERT-Polska/Artemis/pull/3808) · [#3809](https://github.com/CERT-Polska/Artemis/pull/3809)
 - **[DependencyCheck](https://github.com/dependency-check/DependencyCheck)**: MSBuild properties set in the project are resolved. [#9041](https://github.com/dependency-check/DependencyCheck/pull/9041)
 - **[OWASP pytm](https://github.com/OWASP/pytm)**, threat modeling as code: findings are escaped in reports, and elements out of scope are gray again. [#422](https://github.com/OWASP/pytm/pull/422) · [#423](https://github.com/OWASP/pytm/pull/423)
 
 **Compliance and hardening**
 
-- **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)**: the Chilean Cybersecurity Framework Law (Law 21.663) as a framework that anyone can assess against. [#5715](https://github.com/intuitem/ciso-assistant-community/pull/5715)
-- **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: complete preference files, and the values and severity of the selected benchmark. [#914](https://github.com/usnistgov/macos_security/pull/914) · [#915](https://github.com/usnistgov/macos_security/pull/915)
+- **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: complete preference files. [#914](https://github.com/usnistgov/macos_security/pull/914)
 - **[DefectDojo](https://github.com/DefectDojo/django-DefectDojo)**: a report exports only the findings of the page it was opened from. [#17333](https://github.com/DefectDojo/django-DefectDojo/pull/17333)
 
 **Developer tools**
 
 - **Anthropic**: the action that reads long pull request threads, the Python Agent SDK, the cookbooks and the sandbox runtime. [#2250](https://github.com/anthropics/claude-code-action/pull/2250) · [#1757](https://github.com/anthropics/claude-agent-sdk-python/pull/1757) · [#1100](https://github.com/anthropics/claude-cookbooks/pull/1100) · [#1101](https://github.com/anthropics/claude-cookbooks/pull/1101) · [#972](https://github.com/anthropics/sandbox-runtime/pull/972)
-- **[npm](https://github.com/npm/cli/pull/10561)**, **[Jest](https://github.com/jestjs/jest/pull/16785)**, **[TruffleHog](https://github.com/trufflesecurity/trufflehog/pull/5774)**, **[hadolint](https://github.com/hadolint/hadolint/pull/1316)**, **[bat](https://github.com/sharkdp/bat/pull/4350)** and **[MDN in Spanish](https://github.com/mdn/translated-content/pull/41590)**.
+- **[npm](https://github.com/npm/cli/pull/10561)**, **[Jest](https://github.com/jestjs/jest/pull/16785)**, **[TruffleHog](https://github.com/trufflesecurity/trufflehog/pull/5774)**, **[bat](https://github.com/sharkdp/bat/pull/4350)** and **[MDN in Spanish](https://github.com/mdn/translated-content/pull/41590)**.
 
 ### Reported issues
 
