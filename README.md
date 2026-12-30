@@ -13,7 +13,7 @@ I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by G
 
 ### Security advisories and recognition
 
-- **[ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk)**, the official library of the Chilean government to add the national digital identity login to a website: a cookie planted from another subdomain could leave a person inside a session that was not theirs. I reported it in private, with a request that stalled Python servers and two problems in the example hosts. [Version 0.2.0](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#020) is out with the fixes, so update if you use the SDK. The team credits me in those release notes and in its **[hall of fame](https://github.com/digital-gob-cl/cu-sdk/blob/main/SECURITY.md#sal%C3%B3n-de-la-fama)**.
+- **[ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk)**, the official library of the Chilean government to add the national digital identity login to a website: a cookie planted from another subdomain could leave a person inside a session that was not theirs. I reported it in private, with a request that stalled Python servers and two problems in the example hosts. [Version 0.2.0](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#020) is out with the fixes, so update if you use the SDK. I repeated my tests on that version, and what I reported is fixed. After my follow-up report, on 30 December 2026, the team reserved two package names, [`claveunica-server-darwin-universal`](https://www.npmjs.com/package/claveunica-server-darwin-universal) in npm and [`claveunica`](https://pypi.org/project/claveunica/) in PyPI, so nobody else can publish under them. The team credits me in those release notes and in its **[hall of fame](https://github.com/digital-gob-cl/cu-sdk/blob/main/SECURITY.md#sal%C3%B3n-de-la-fama)**.
 - **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: the SCAP content that checks a Mac against a benchmark used the recommended values instead of the ones that benchmark sets. With the DISA STIG for macOS 27, it accepted a limit of 6 failed login attempts, and that benchmark allows 3. It now uses the values and the severity of the selected benchmark. A NIST maintainer reviewed my fix, added the last two severities and merged it. [#915](https://github.com/usnistgov/macos_security/pull/915)
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: a scanned website could make a `curl` command in the report upload a local file from the computer of the person who runs it. I reported it in private, and it was fixed the same day. [GHSA-pc3p-rh7c-jj25](https://github.com/wapiti-scanner/wapiti/security/advisories/GHSA-pc3p-rh7c-jj25)
 
@@ -21,7 +21,7 @@ I have sent dozens of other reports in private to vendors and open source projec
 
 ### Merged contributions
 
-As of 29 December 2026, 30 pull requests in 18 projects, counting the NIST one above:
+As of 30 December 2026, 30 pull requests in 18 projects, counting the NIST one above:
 
 - **[OWASP Web Security Testing Guide](https://github.com/OWASP/wstg)**, the reference for testing web applications. [#1912](https://github.com/OWASP/wstg/pull/1912) · [#1917](https://github.com/OWASP/wstg/pull/1917) · [#1920](https://github.com/OWASP/wstg/pull/1920) · [#1921](https://github.com/OWASP/wstg/pull/1921) · [#1922](https://github.com/OWASP/wstg/pull/1922)
   - SQL injection: payloads that current databases reject now work.
@@ -84,7 +84,7 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 
 - **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: two CRLF injection templates that never matched now do. [#18815](https://github.com/projectdiscovery/nuclei-templates/pull/18815)
 - **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: support for the current version of `humble`. [#3809](https://github.com/CERT-Polska/Artemis/pull/3809)
-- **[DependencyCheck](https://github.com/dependency-check/DependencyCheck)**: MSBuild properties set in the project are resolved. [#9041](https://github.com/dependency-check/DependencyCheck/pull/9041)
+- **[DependencyCheck](https://github.com/dependency-check/DependencyCheck)**: package versions that come from MSBuild properties, imported files or central package management are read, so the vulnerable .NET packages of those projects show up in the report. [#9041](https://github.com/dependency-check/DependencyCheck/pull/9041)
 - **[OWASP pytm](https://github.com/OWASP/pytm)**, threat modeling as code: findings are escaped in reports, and elements out of scope are gray again. [#422](https://github.com/OWASP/pytm/pull/422) · [#423](https://github.com/OWASP/pytm/pull/423)
 
 **Compliance and hardening**
