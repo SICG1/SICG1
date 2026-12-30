@@ -14,13 +14,14 @@ I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by G
 ### Security advisories and recognition
 
 - **[ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk)**, the official library of the Chilean government to add the national digital identity login to a website: a cookie planted from another subdomain could leave a person inside a session that was not theirs. I reported it in private, with a request that stalled Python servers and two problems in the example hosts. [Version 0.2.0](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#020) is out with the fixes, so update if you use the SDK. The team credits me in those release notes and in its **[hall of fame](https://github.com/digital-gob-cl/cu-sdk/blob/main/SECURITY.md#sal%C3%B3n-de-la-fama)**.
+- **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: the SCAP content that checks a Mac against a benchmark used the recommended values instead of the ones that benchmark sets. With the DISA STIG for macOS 27, it accepted a limit of 6 failed login attempts, and that benchmark allows 3. It now uses the values and the severity of the selected benchmark. A NIST maintainer reviewed my fix, added the last two severities and merged it. [#915](https://github.com/usnistgov/macos_security/pull/915)
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: a scanned website could make a `curl` command in the report upload a local file from the computer of the person who runs it. I reported it in private, and it was fixed the same day. [GHSA-pc3p-rh7c-jj25](https://github.com/wapiti-scanner/wapiti/security/advisories/GHSA-pc3p-rh7c-jj25)
 
 I have sent dozens of other reports in private to vendors and open source projects. I add each one here once its fix is public.
 
 ### Merged contributions
 
-As of 29 December 2026, 30 pull requests in 18 projects:
+As of 29 December 2026, 30 pull requests in 18 projects, counting the NIST one above:
 
 - **[OWASP Web Security Testing Guide](https://github.com/OWASP/wstg)**, the reference for testing web applications. [#1912](https://github.com/OWASP/wstg/pull/1912) · [#1917](https://github.com/OWASP/wstg/pull/1917) · [#1920](https://github.com/OWASP/wstg/pull/1920) · [#1921](https://github.com/OWASP/wstg/pull/1921) · [#1922](https://github.com/OWASP/wstg/pull/1922)
   - SQL injection: payloads that current databases reject now work.
@@ -29,7 +30,6 @@ As of 29 December 2026, 30 pull requests in 18 projects:
   - Rate limits: how variants of a path bypass them, and how to confirm it.
 - **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)**, a governance, risk and compliance platform: a locked assessment no longer changes when it is synced to actions, and the Chilean Cybersecurity Framework Law (Law 21.663) is now a framework that anyone can assess against. [#5714](https://github.com/intuitem/ciso-assistant-community/pull/5714) · [#5715](https://github.com/intuitem/ciso-assistant-community/pull/5715)
 - **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)**, a password server: rate limits count an IPv6 /64 as one client, so changing address no longer resets them. [#8156](https://github.com/dani-garcia/vaultwarden/pull/8156)
-- **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: the SCAP content uses the values and the severity of the selected benchmark. [#915](https://github.com/usnistgov/macos_security/pull/915)
 - **[testssl.sh](https://github.com/testssl/testssl.sh)**, which checks TLS servers: the size of the ephemeral DH key counts for the rating again, and insecure redirects are found in more cases. [#3292](https://github.com/testssl/testssl.sh/pull/3292) · [#3293](https://github.com/testssl/testssl.sh/pull/3293)
 - **[Nuclei templates](https://github.com/projectdiscovery/nuclei-templates)**: two templates that missed vulnerable servers, because of the case of a header, now match. [#18806](https://github.com/projectdiscovery/nuclei-templates/pull/18806)
 - **[Artemis](https://github.com/CERT-Polska/Artemis)**, the scanner of CERT Polska: it now reads login forms correctly on pages that redirect, and a limit below one request per second no longer turns the limit off in port scanning and crawling. [#3808](https://github.com/CERT-Polska/Artemis/pull/3808) · [#3810](https://github.com/CERT-Polska/Artemis/pull/3810)
