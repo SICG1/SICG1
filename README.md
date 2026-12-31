@@ -7,7 +7,7 @@
 
 I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by Grupotech**, in Chile. I work on detection, SIEM with Wazuh, penetration testing, ISO&nbsp;27001 and the Chilean cybersecurity and data protection laws. I hold the [ISO&nbsp;27001 lead auditor certificate](https://www.credly.com/badges/2259de59-f49e-4657-a9c9-a1b1d7890532/public_url) of Capacitación USACH, Chile. I also fix bugs in security tools and report the vulnerabilities I find.
 
-I speak Spanish, but you can talk or write to me in any language: I use real-time models to translate messages and information.
+**Languages:** I speak Spanish and welcome messages and meetings in any language, supported by real-time speech and text translation models.
 
 <p>
 <a href="https://www.linkedin.com/in/sebastiansicg/"><img src="assets/linkedin.svg" height="48" alt="Connect with me on LinkedIn"></a>
