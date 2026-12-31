@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by Grupotech**, in Chile. I work on detection, SIEM with Wazuh, penetration testing, ISO&nbsp;27001 and the Chilean cybersecurity and data protection laws. I passed the ISO/IEC&nbsp;27001:2022 lead auditor course at the University of Santiago, Chile. I also fix bugs in open source security tools and report the vulnerabilities I find.
+I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by Grupotech**, in Chile. I work on detection, SIEM with Wazuh, penetration testing, ISO&nbsp;27001 and the Chilean cybersecurity and data protection laws. I hold the [ISO&nbsp;27001 lead auditor certificate](https://www.credly.com/badges/2259de59-f49e-4657-a9c9-a1b1d7890532/public_url) of Capacitación USACH, Chile. I also fix bugs in open source security tools and report the vulnerabilities I find.
 
 <p>
 <a href="https://www.linkedin.com/in/sebastiansicg/"><img src="assets/linkedin.svg" height="48" alt="Connect with me on LinkedIn"></a>
