@@ -16,7 +16,8 @@ I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by G
 - **[ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk)**, the official library of the Chilean government to add the national digital identity login to a website. I sent two reports in private, and the team has published a change for every point in both. The full reports stay private for now.
   - First report, 26 December 2026: a cookie planted from another subdomain could leave a person inside a session that was not theirs, a request could stall Python servers, and the example hosts had two problems. [Version 0.2.0](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#020) fixed them. I repeated my tests on that version, and what I reported is fixed.
   - Second report, 30 December 2026: I reviewed version 0.2.0 in full and sent 15 patches, tested on Linux, Windows and macOS, that fix what I found. On macOS, the SDK asked for an npm package name that nobody had published, so with Bun whoever registered it could run code inside the application. Also, a person who read an unused callback address, for example in a proxy log, could finish that login as someone else. The team reserved the name that same morning, and [version 0.2.1](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#021) came out that day.
-  - If you use the SDK, update to [version 0.2.2](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#022), the current one. The team credits me in the notes of 0.2.0 and 0.2.1, and in its **[hall of fame](https://github.com/digital-gob-cl/cu-sdk/blob/main/SECURITY.md#sal%C3%B3n-de-la-fama)**.
+  - [Version 0.2.2](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#022), 31 December 2026, is the team's own hardening: another subdomain can no longer interrupt a login in progress, the client refuses an ID or a secret with control characters, and the text of a Python identity no longer shows the RUN or the names. It is the current version, so update to it if you use the SDK.
+  - The team credits me in the notes of 0.2.0 and 0.2.1, and in its **[hall of fame](https://github.com/digital-gob-cl/cu-sdk/blob/main/SECURITY.md#sal%C3%B3n-de-la-fama)**.
 - **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: the SCAP content that checks a Mac against a benchmark used the recommended values instead of the ones that benchmark sets. With the DISA STIG for macOS 27, it accepted a limit of 6 failed login attempts, and that benchmark allows 3. It now uses the values and the severity of the selected benchmark. A NIST maintainer reviewed my fix, added the last two severities and merged it. [#915](https://github.com/usnistgov/macos_security/pull/915)
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: a scanned website could make a `curl` command in the report upload a local file from the computer of the person who runs it. I reported it in private, and it was fixed the same day. [GHSA-pc3p-rh7c-jj25](https://github.com/wapiti-scanner/wapiti/security/advisories/GHSA-pc3p-rh7c-jj25)
 
@@ -24,7 +25,7 @@ I have sent dozens of other reports in private to vendors and open source projec
 
 ### Merged contributions
 
-As of 30 December 2026, 30 pull requests in 18 projects, counting the NIST one above:
+As of 31 December 2026, 33 pull requests in 20 projects, counting the NIST one above:
 
 - **[OWASP Web Security Testing Guide](https://github.com/OWASP/wstg)**, the reference for testing web applications. [#1912](https://github.com/OWASP/wstg/pull/1912) · [#1917](https://github.com/OWASP/wstg/pull/1917) · [#1920](https://github.com/OWASP/wstg/pull/1920) · [#1921](https://github.com/OWASP/wstg/pull/1921) · [#1922](https://github.com/OWASP/wstg/pull/1922)
   - SQL injection: payloads that current databases reject now work.
@@ -43,7 +44,9 @@ As of 30 December 2026, 30 pull requests in 18 projects, counting the NIST one a
 - **[pefile](https://github.com/erocarrera/pefile)**, which reads Windows executables: `dump_dict()` now includes the forwarded libraries of bound imports. [#757](https://github.com/erocarrera/pefile/pull/757)
 - **[ARTEX](https://github.com/BaaRai/ARTEX)**, an AI penetration testing system: live streams no longer skip events and end when the server stops, the next model profile is tried when a request is too large, the server takes its port before it opens the data stores, settings keep unsaved input, and idle tasks make fewer database queries. [#2293](https://github.com/BaaRai/ARTEX/pull/2293) · [#2294](https://github.com/BaaRai/ARTEX/pull/2294) · [#2295](https://github.com/BaaRai/ARTEX/pull/2295) · [#2297](https://github.com/BaaRai/ARTEX/pull/2297) · [#2298](https://github.com/BaaRai/ARTEX/pull/2298) · [#2299](https://github.com/BaaRai/ARTEX/pull/2299)
 - **[Alderson](https://github.com/divergentlabsxyz/alderson)**, a security sidecar: it did not start with the pinned version of ONNX Runtime, so I updated it. [#2](https://github.com/divergentlabsxyz/alderson/pull/2)
-- Developer tools: **[folium](https://github.com/python-visualization/folium/pull/2526)** escapes the dates of its timeline slider, **[hadolint](https://github.com/hadolint/hadolint/pull/1316)** skips names that a shell cannot use as variables, **[mcp-proxy](https://github.com/punkpeye/mcp-proxy/pull/145)** has README examples that run, and **[Buzz](https://github.com/chidiwilliams/buzz/pull/1776)** has a corrected Spanish translation.
+- **[DefectDojo](https://github.com/DefectDojo/django-DefectDojo)**, a vulnerability management platform: a report exports only the findings of the page it was opened from. [#17333](https://github.com/DefectDojo/django-DefectDojo/pull/17333)
+- **[MISP taxonomies](https://github.com/MISP/misp-taxonomies)**, shared labels for threat intelligence: a label in the NIS2 taxonomy is corrected. [#371](https://github.com/MISP/misp-taxonomies/pull/371)
+- Developer tools: **[folium](https://github.com/python-visualization/folium)** escapes the dates of its timeline slider ([#2526](https://github.com/python-visualization/folium/pull/2526)) and can send request headers with its map tiles ([#2499](https://github.com/python-visualization/folium/pull/2499)), **[hadolint](https://github.com/hadolint/hadolint/pull/1316)** skips names that a shell cannot use as variables, **[mcp-proxy](https://github.com/punkpeye/mcp-proxy/pull/145)** has README examples that run, and **[Buzz](https://github.com/chidiwilliams/buzz/pull/1776)** has a corrected Spanish translation.
 
 <details>
 <summary><b>See the mitmproxy change, before and after</b></summary>
@@ -79,7 +82,7 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 **Detection and response**
 
 - **[Sigma](https://github.com/SigmaHQ/sigma)**: 14 rules match the doubled percent sign that Sysmon writes, and the AeDebug persistence rule matches the debugger command line. [#6862](https://github.com/SigmaHQ/sigma/pull/6862) · [#6864](https://github.com/SigmaHQ/sigma/pull/6864)
-- **[MISP](https://github.com/MISP/MISP)**: Suricata rules for file names load and match, URLs with a bracketed `://` are read, and a label in the NIS2 taxonomy is corrected. [#11454](https://github.com/MISP/MISP/pull/11454) · [#11455](https://github.com/MISP/MISP/pull/11455) · [taxonomies #371](https://github.com/MISP/misp-taxonomies/pull/371)
+- **[MISP](https://github.com/MISP/MISP)**: Suricata rules for file names load and match, and URLs with a bracketed `://` are read. [#11454](https://github.com/MISP/MISP/pull/11454) · [#11455](https://github.com/MISP/MISP/pull/11455)
 - **[OWASP ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)**: excluding `XML` from a rule removes its XML targets. [#3866](https://github.com/owasp-modsecurity/ModSecurity/pull/3866)
 - **[ClamAV](https://github.com/Cisco-Talos/clamav)**: reading short octal escapes in PDF strings. [#2031](https://github.com/Cisco-Talos/clamav/pull/2031)
 
@@ -93,7 +96,6 @@ These pull requests are open and waiting for the maintainers. This is a selectio
 **Compliance and hardening**
 
 - **[macOS Security Compliance Project](https://github.com/usnistgov/macos_security)**, from NIST: complete preference files. [#914](https://github.com/usnistgov/macos_security/pull/914)
-- **[DefectDojo](https://github.com/DefectDojo/django-DefectDojo)**: a report exports only the findings of the page it was opened from. [#17333](https://github.com/DefectDojo/django-DefectDojo/pull/17333)
 
 **Developer tools**
 
