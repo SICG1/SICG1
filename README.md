@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by Grupotech**, in Chile. I work on detection, SIEM with Wazuh, penetration testing, ISO&nbsp;27001 and the Chilean cybersecurity and data protection laws. I am an ISO&nbsp;27001 lead auditor. I also fix bugs in open source security tools and report the vulnerabilities I find.
+I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by Grupotech**, in Chile. I work on detection, SIEM with Wazuh, penetration testing, ISO&nbsp;27001 and the Chilean cybersecurity and data protection laws. I passed the ISO/IEC&nbsp;27001:2022 lead auditor course at the University of Santiago, Chile. I also fix bugs in open source security tools and report the vulnerabilities I find.
 
 <p>
 <a href="https://www.linkedin.com/in/sebastiansicg/"><img src="assets/linkedin.svg" height="48" alt="Connect with me on LinkedIn"></a>
@@ -16,7 +16,7 @@ I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by G
 - **[ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk)**, the official library of the Chilean government to add the national digital identity login to a website. I sent two reports in private, and the team has published a change for every point in both. The full reports stay private for now.
   - First report, 26 December 2026: a cookie planted from another subdomain could leave a person inside a session that was not theirs, a request could stall Python servers, and the example hosts had two problems. [Version 0.2.0](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#020) fixed them. I repeated my tests on that version, and what I reported is fixed.
   - Second report, 30 December 2026: I reviewed version 0.2.0 in full and sent 15 patches, tested on Linux, Windows and macOS, that fix what I found.
-    - The most serious point was a software supply chain attack through an unclaimed package name, similar to dependency confusion ([MITRE ATT&CK T1195.001](https://attack.mitre.org/techniques/T1195/001/)). On macOS with Bun, whoever registered that name could run code inside the application: steal keys, accept false identities or encrypt files, as ransomware does ([T1486](https://attack.mitre.org/techniques/T1486/)). High severity, by my own estimate: CVSS 4.0 7.7 and CVSS 3.1 7.5. I showed the code execution in a lab with a harmless package. I did not run ransomware, and I know of no real case.
+    - The most serious point was a software supply chain attack through an unclaimed package name, similar to dependency confusion ([MITRE ATT&CK T1195.001](https://attack.mitre.org/techniques/T1195/001/)). On macOS with Bun, whoever registered that name could run code inside the application, for example to steal its keys or accept false identities. High severity, by my own estimate: CVSS 4.0 7.7 and CVSS 3.1 7.5. I showed the code execution in a lab with a harmless package. I know of no real case.
     - A person who read an unused callback address, for example in a proxy log, could finish that login as someone else.
     - The team reserved the package name that same morning, and [version 0.2.1](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#021), with a change for every point, came out that day.
   - [Version 0.2.2](https://github.com/digital-gob-cl/cu-sdk/blob/main/RELEASES.md#022), 31 December 2026, is the team's own hardening: another subdomain can no longer interrupt a login in progress, the client refuses an ID or a secret with control characters, and the text of a Python identity no longer shows the RUN or the names. It is the current version, so update to it if you use the SDK.
@@ -25,6 +25,14 @@ I'm Sebastián Cifuentes. I lead cybersecurity operations at **Cut Security by G
 - **[Wapiti](https://github.com/wapiti-scanner/wapiti)**, a web vulnerability scanner: a scanned website could make a `curl` command in the report upload a local file from the computer of the person who runs it. I reported it in private, and it was fixed the same day. [GHSA-pc3p-rh7c-jj25](https://github.com/wapiti-scanner/wapiti/security/advisories/GHSA-pc3p-rh7c-jj25)
 
 I have sent dozens of other reports in private to vendors and open source projects. I add each one here once its fix is public.
+
+### Penetration testing and vulnerability research
+
+More than 70 documented findings, 13 of them critical and more than 20 high. I count penetration tests and the vulnerabilities that a vendor or a project confirmed. Client names and details stay private.
+
+- **Penetration tests**: 44 findings in external, internal, web and API tests. 13 critical, 14 high, 10 medium, 3 low and 4 informational.
+- **What they include**: credentials in plain text, databases and admin consoles open to the internet, services without authentication, visible source code, and software with known vulnerabilities.
+- **What the client receives**: an executive report and a technical one, with the evidence, the severity and the fix for each finding. When the client asks for it, I test again after the fixes.
 
 ### Merged contributions
 
@@ -118,6 +126,14 @@ In **[Claude Code](https://github.com/anthropics/claude-code)**, each one with t
 ### Rapid response kits
 
 **[cutsecurity-respuesta-rapida](https://github.com/SICG1/cutsecurity-respuesta-rapida)** helps you check your systems when a vulnerability starts being exploited. Each kit has a read-only checker, detection rules and a guide in Spanish.
+
+### Training and competitions
+
+- **ANCI National Cybersecurity Exercise 2026**, from the Chilean cybersecurity agency: 22nd of 321 teams, competing alone. [Certificate](https://hackrocks.com/certs/bad56563-f310-49b9-8f4f-309f3764d2bf)
+- **CTF Llaitún 2026**: 10th of 177 active players, with a special mention as the best team of one person.
+- **Courses and certifications, 2026**: Wazuh for Security Engineers, Fortinet NSE 1, Kaspersky Industrial CyberSecurity, and the ANCI course on incident response.
+- **Degree**: higher technician in cybersecurity (AIEP, 2025), passed with highest distinction. I am studying cybersecurity engineering.
+- **Member** of ASICI and of the Foro Nacional de Ciberseguridad.
 
 ### Contact
 
